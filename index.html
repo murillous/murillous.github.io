@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murilo Castelhano, desenvolvedor full-stack</title>
+<meta name="description" content="Desenvolvedor full-stack em São Luís, MA. Node.js, React, TypeScript e Spring Boot. Autor do Bridger, fundador do Prisma Labs e engenheiro de software na Thera.">
+<meta name="theme-color" content="#2340D9">
+<link rel="canonical" href="https://murillous.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://murillous.github.io/">
+<meta property="og:title" content="Murilo Castelhano, desenvolvedor full-stack">
+<meta property="og:description" content="Um portfólio em forma de álbum de figurinhas. Abra o pacotinho e cole os projetos.">
+<meta property="og:image" content="https://murillous.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="pular" href="#projetos">Pular para os projetos</a>
+
+<header class="capa">
+  <nav aria-label="Principal">
+    <a href="#projetos">Projetos</a>
+    <a href="#experiencia" class="so-largo">Experiência</a>
+    <a href="#ferramentas" class="so-largo">Ferramentas</a>
+    <a href="#gostos">Fora do código</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <div class="capa-corpo">
+    <div class="capa-texto">
+      <h1 id="nome" aria-label="Murilo Castelhano"><span aria-hidden="true">Murilo</span><span aria-hidden="true">Castelhano</span></h1>
+      <p class="lead">Sou desenvolvedor full-stack em São Luís, no Maranhão. Trabalho com Node.js, React, TypeScript e Spring Boot, da arquitetura ao deploy. Às vezes solto o teclado e pego o ferro de solda.</p>
+      <p class="acoes">
+        <a class="botao" href="#contato">Falar comigo</a>
+        <a class="link" href="curriculo-murilo-castelhano.pdf">Baixar currículo (PDF)</a>
+      </p>
+    </div>
+    <div class="capa-figuras">
+      <figure class="figurinha retrato inclina" id="retrato">
+        <img src="img/murilo.webp" width="880" height="1100" alt="Murilo sorrindo, de camisa preta, na frente de uma cortina clara" fetchpriority="high">
+        <figcaption>Murilo <span>Full-stack</span></figcaption>
+      </figure>
+      <button class="pacote" id="pacote" type="button">
+        <span class="pacote-topo" aria-hidden="true"></span>
+        <span class="pacote-corpo"><b>11 projetos</b><span>Abrir pacotinho</span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="projetos" class="album">
+  <h2>Três para abrir agora</h2>
+  <p class="intro">Os três estão no ar. Clique no espaço da figurinha para colar.</p>
+
+  <article class="destaque bridger" id="bridger" data-nome="Bridger" data-stack="TypeScript,Node.js,SQLite,PostgreSQL">
+    <button class="vaga larga inclina" type="button"><img src="img/bridger.webp" width="1200" height="750" alt=""></button>
+    <div>
+      <h3>Bridger</h3>
+      <p>Framework open source de bots em TypeScript. O mesmo plugin roda no WhatsApp, no Telegram e no chat de um site: troca-se o transporte, e o código do bot continua igual. Cuida de fila, comandos, agendamento e storage.</p>
+      <p>Criei o projeto, o código, os pacotes no npm e a documentação.</p>
+      <p class="links"><a href="https://thera-org.github.io/usebridger/">Abrir o site do Bridger</a><a href="https://github.com/thera-org/usebridger">Ver o código</a></p>
+    </div>
+  </article>
+
+  <div class="dupla">
+    <article class="destaque prisma" id="prisma" data-nome="Prisma Labs" data-stack="">
+      <button class="vaga larga inclina" type="button"><img src="img/prisma.webp" width="1200" height="750" alt="" loading="lazy"></button>
+      <div>
+        <h3>Prisma Labs</h3>
+        <p>Laboratório de software na UEMA, feito de alunos para alunos. Faz pesquisa, sistemas para a universidade e software para pequenos negócios.</p>
+        <p>Sou o fundador e fiz o site.</p>
+        <p class="links"><a href="https://prisma-labs.dev.br/">Abrir o site do Prisma Labs</a></p>
+      </div>
+    </article>
+    <article class="destaque thera" id="thera" data-nome="Thera Software House" data-stack="">
+      <button class="vaga larga inclina" type="button"><img src="img/thera.webp" width="1200" height="750" alt="" loading="lazy"></button>
+      <div>
+        <h3>Thera Software House</h3>
+        <p>Fábrica de software com produtos para obras, clínicas, oficinas, prefeituras e escolas, além de sistemas sob medida.</p>
+        <p>Sou engenheiro de software lá e fiz o site.</p>
+        <p class="links"><a href="https://therash.com.br/">Abrir o site da Thera</a></p>
+      </div>
+    </article>
+  </div>
+
+  <h2 class="segundo">Em uso, em campo e na bancada</h2>
+  <div class="grade">
+    <article id="escola" data-nome="Sistema de Gestão Escolar" data-stack="Java,Spring Boot,React,Next.js,PostgreSQL,Docker,Hexagonal">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#121C4F" d="M0 0h240v300H0z"/><g fill="#fff"><circle cx="38" cy="46" r="3"/><circle cx="200" cy="80" r="3"/><circle cx="62" cy="120" r="2"/><circle cx="188" cy="30" r="2"/><circle cx="30" cy="170" r="2"/></g><path fill="#FFC917" d="M98 168h44l-22 62z"/><path fill="#F2455B" d="M88 130l-20 44h104l-20-44z"/><path fill="#fff" d="M120 30c30 28 36 66 30 138H90c-6-72 0-110 30-138z"/><circle cx="120" cy="100" r="15" fill="#2340D9"/><path fill="#8FB4FF" d="M0 236h240v64H0z"/><path fill="#fff" d="M28 220h64v80H28zM148 220h64v80h-64z"/><path fill="#F2455B" d="M20 220l40-26 40 26zM140 220l40-26 40 26z"/><g fill="#2340D9"><path d="M40 236h14v18H40zM66 236h14v18H66zM160 236h14v18h-14zM186 236h14v18h-14zM52 270h16v30H52zM172 270h16v30h-16z"/></g></svg></button>
+      <h3>Sistema de Gestão Escolar</h3>
+      <p>Gestão da Escola Caminho das Estrelas, no Centro de Lançamento de Alcântara. Atende 200 alunos e 20 professores.</p>
+    </article>
+    <article id="neolab" data-nome="NeoLab" data-stack="TypeScript,React,Next.js,PostgreSQL,Docker,VPS,Hexagonal">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#3CCB9B" d="M0 0h240v300H0z"/><path fill="#121C4F" d="M0 250h240v50H0z"/><path fill="#fff" d="M92 40h56v14h-8v62l56 112c6 12-2 22-14 22H58c-12 0-20-10-14-22l56-112V54h-8z"/><path fill="#F2455B" d="M80 176h80l26 52c3 7-1 12-8 12H62c-7 0-11-5-8-12z"/><g fill="#FFC917"><circle cx="104" cy="206" r="12"/><circle cx="140" cy="194" r="7"/><circle cx="148" cy="222" r="9"/></g><g fill="#2340D9"><circle cx="118" cy="150" r="7"/><circle cx="126" cy="122" r="5"/></g></svg></button>
+      <h3>NeoLab</h3>
+      <p>Inventário de materiais e tarefas para laboratórios da UEMA. Em uso por 2 laboratórios, com mais de 50 alunos ativos.</p>
+    </article>
+    <article id="ciclus" data-nome="Estação Ciclus" data-stack="Node.js,Express,Firebase,Next.js,Chart.js,REST">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#8FB4FF" d="M0 0h240v300H0z"/><g fill="none" stroke="#fff" stroke-width="3"><circle cx="120" cy="140" r="96"/><circle cx="120" cy="140" r="64"/><circle cx="120" cy="140" r="32"/></g><g><path fill="#F2455B" d="M120 140l-16-88a90 90 0 0132 0z"/><path fill="#FFC917" d="M120 140l40-52a66 66 0 0122 26z"/><path fill="#121C4F" d="M120 140l78-14a80 80 0 010 28z"/><path fill="#2340D9" d="M120 140l34 48a58 58 0 01-26 10z"/><path fill="#fff" d="M120 140l-40 34a52 52 0 01-10-20z"/><path fill="#2340D9" d="M120 140l-68-30a74 74 0 0118-26z"/></g><circle cx="120" cy="140" r="9" fill="#121C4F"/><path fill="#3CCB9B" d="M0 258c40-24 80-24 120 0s80 24 120 0v42H0z"/></svg></button>
+      <h3>Estação Ciclus</h3>
+      <p>API pública para a estação meteorológica da UEMA, com painel em tempo real, rosa dos ventos e Delta T para pulverização.</p>
+      <p class="links"><a href="https://github.com/murillous/agronomia-API">Ver o código da API</a></p>
+    </article>
+    <article id="luma" data-nome="Chatbot de WhatsApp com IA" data-stack="Node.js,Express,WebSockets,SSE,Cloudflare Tunnel,Claude API,Gemini,OpenAI API,DeepSeek">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#F2455B" d="M0 0h240v300H0z"/><path fill="#fff" d="M52 60h136a28 28 0 0128 28v84a28 28 0 01-28 28h-72l-44 40v-40H52a28 28 0 01-28-28V88a28 28 0 0128-28z"/><path fill="#121C4F" d="M72 104h22v34H72zM146 104h22v34h-22z"/><path d="M88 158c18 18 46 18 64 0" fill="none" stroke="#121C4F" stroke-width="9" stroke-linecap="round"/><path fill="#FFC917" d="M184 28l9 22 23 9-23 9-9 22-9-22-23-9 23-9z"/><path fill="#121C4F" d="M140 236h72a12 12 0 0112 12v20a12 12 0 01-12 12h-72a12 12 0 01-12-12v-20a12 12 0 0112-12z"/><g fill="#fff"><circle cx="156" cy="258" r="6"/><circle cx="176" cy="258" r="6"/><circle cx="196" cy="258" r="6"/></g></svg></button>
+      <h3>Chatbot de WhatsApp com IA</h3>
+      <p>Conversa usando Gemini, Claude, OpenAI ou DeepSeek. Passou de 8.000 interações, com resposta média de 1 segundo.</p>
+      <p class="links"><a href="https://github.com/murillous/LumaBot">Ver o código da Luma</a></p>
+    </article>
+    <article id="metricon" data-nome="Metricon" data-stack="Next.js,TypeScript,Supabase,Gemini,Function calling">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#FFC917" d="M0 0h240v300H0z"/><g fill="#F2455B"><path d="M0 196h54v30H0zM60 196h74v30H60zM140 196h74v30h-74zM220 196h20v30h-20zM0 232h20v30H0zM26 232h74v30H26zM106 232h74v30h-74zM186 232h54v30h-54zM0 268h54v32H0zM60 268h74v32H60zM140 268h74v32h-74zM220 268h20v32h-20z"/></g><path fill="#fff" d="M48 154a72 72 0 01144 0z"/><path fill="#2340D9" d="M104 74h32v80h-32z"/><path fill="#121C4F" d="M30 152h180a10 10 0 010 24H30a10 10 0 010-24z"/></svg></button>
+      <h3>Metricon</h3>
+      <p>Orçamento de obra por chat. Os preços vêm da tabela SINAPI via function calling, então a IA não inventa valor. Feito no 2º Hackathon CREA-MA.</p>
+    </article>
+    <article id="dmovel" data-nome="DMovel" data-stack="Flutter,Python,YOLO,MapBox,MVVM">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#2340D9" d="M0 0h240v300H0z"/><path fill="#121C4F" d="M80 90h80l80 210H0z"/><g fill="#fff"><path d="M84 104h12l-8 34H72zM106 104h11l-2 34h-15zM126 104h11l5 34h-15zM147 104h10l13 34h-15zM62 164h20l-12 52H42zM97 164h20l-2 52H88zM128 164h20l8 52h-27zM160 164h18l20 52h-28zM32 240h34l-16 60H8zM82 240h34l-2 60H70zM128 240h34l10 60h-42zM176 240h32l24 60h-44z"/></g><path d="M24 118V94h26M190 94h26v24M216 226v24h-26M50 250H24v-24" fill="none" stroke="#FFC917" stroke-width="8"/><path fill="#FFC917" d="M24 46h112v32H24z"/><path fill="#121C4F" d="M36 58h54v8H36zM98 58h26v8H98z"/></svg></button>
+      <h3>DMovel</h3>
+      <p>App de navegação acessível. Refiz a base em Flutter e treinei um YOLO que acha rampa, escada, faixa e piso tátil, com mAP50 acima de 80%. FAPEMA, 2026.</p>
+    </article>
+    <article id="transformador" data-nome="Diagnóstico de Transformadores" data-stack="ESP32,C++,PlatformIO,MQTT,FFT,React">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#121C4F" d="M0 0h240v300H0z"/><path fill="#8FB4FF" d="M50 110h140v120H50z"/><path fill="#fff" d="M40 96h160v18H40zM40 226h160v16H40z"/><g fill="#2340D9"><path d="M64 124h12v92H64zM86 124h12v92H86zM142 124h12v92h-12zM164 124h12v92h-12z"/></g><g fill="#F2455B"><path d="M66 52h20v44H66zM110 52h20v44h-20zM154 52h20v44h-20z"/></g><g fill="#fff"><path d="M60 62h32v8H60zM60 78h32v8H60zM104 62h32v8h-32zM104 78h32v8h-32zM148 62h32v8h-32zM148 78h32v8h-32z"/></g><path fill="#FFC917" d="M130 128l-30 48h18l-8 38 32-50h-20z"/><path d="M0 270h40l10-14 14 30 14-40 14 44 12-28 10 8h30l10-18 14 32 12-22 10 8h50" fill="none" stroke="#3CCB9B" stroke-width="6" stroke-linejoin="round"/></svg></button>
+      <h3>Diagnóstico de Transformadores</h3>
+      <p>Mede vibração, temperatura e grandezas elétricas para prever falha. Custa menos de R$ 200 em componentes; sistemas comerciais equivalentes vão de R$ 15.000 a R$ 80.000. UEMA, 2026.</p>
+      <p class="links"><a href="https://github.com/murillous/transformer-health-monitor">Ver o código do monitor</a></p>
+    </article>
+    <article id="termoeletrico" data-nome="Dispositivo Termoelétrico" data-stack="ESP32,C++,Controle PID,IoT">
+      <button class="vaga" type="button"><svg viewBox="0 0 240 300" aria-hidden="true"><path fill="#fff" d="M0 0h240v300H0z"/><path fill="#8FB4FF" d="M0 120c40-18 80-18 120 0s80 18 120 0v180H0z"/><path fill="#2340D9" d="M0 200c40-18 80-18 120 0s80 18 120 0v100H0z"/><path fill="#F2455B" d="M40 178c30-44 88-44 118 0 -30 44-88 44-118 0zM150 178l46-32v64z"/><circle cx="72" cy="170" r="8" fill="#fff"/><circle cx="72" cy="170" r="4" fill="#121C4F"/><path fill="#121C4F" d="M176 30a18 18 0 0136 0v70a26 26 0 11-36 0z"/><path fill="#fff" d="M184 30a10 10 0 0120 0v76a18 18 0 11-20 0z"/><path fill="#3CCB9B" d="M190 78h8v32a11 11 0 11-8 0z"/></svg></button>
+      <h3>Dispositivo Termoelétrico</h3>
+      <p>Protótipo para conservar sêmen na aquicultura. Um PID em C++ segura a temperatura entre 4 °C e 8 °C, com ajuste por Wi-Fi. FAPEMA, 2024.</p>
+    </article>
+  </div>
+</section>
+
+<section id="experiencia" class="experiencia">
+  <h2>Onde eu trabalho</h2>
+  <ul class="linha">
+    <li><p class="quando">Jan. 2026 até hoje</p><div><h3>Vale, Usina de Pelotização de São Luís</h3><p class="cargo">Estagiário em Planejamento e Controle de Manutenção</p><p>Automatizo planilhas e relatórios de manutenção em VBA, acompanho indicadores e apoio a programação de ordens e materiais.</p></div></li>
+    <li><p class="quando">2025 até hoje</p><div><h3>Thera Software House</h3><p class="cargo">Engenheiro de software</p><p>Construo sistemas próprios e sob medida para clientes de setores bem diferentes.</p></div></li>
+    <li><p class="quando">2023 até hoje</p><div><h3>Thera Academic Software House, UEMA</h3><p class="cargo">Coordenador e engenheiro de software</p><p>Formo e coordeno equipes técnicas. Colocamos sistemas em produção para escolas e laboratórios, da arquitetura ao deploy em VPS com Docker.</p></div></li>
+    <li><p class="quando">2023 até hoje</p><div><h3>Projetos independentes</h3><p class="cargo">Desenvolvedor full-stack, remoto</p><p>Soluções de ponta a ponta, com foco em integração de LLMs e arquitetura orientada a eventos.</p></div></li>
+    <li><p class="quando">Até jul. 2028</p><div><h3>Engenharia da Computação, UEMA</h3><p class="cargo">Bacharelado, 8º período</p></div></li>
+  </ul>
+</section>
+
+<section id="ferramentas" class="ferramentas">
+  <div>
+    <h2>Ferramentas</h2>
+    <p class="intro">Escolha uma e veja em que projeto eu usei.</p>
+    <dl id="grupos">
+      <div><dt>Linguagens</dt><dd>TypeScript, JavaScript, Java, C++, Python, VBA</dd></div>
+      <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, Chart.js, GSAP, Three.js, Flutter</dd></div>
+      <div><dt>Backend</dt><dd>Node.js, Express, Spring Boot, REST, WebSockets, SSE</dd></div>
+      <div><dt>Dados</dt><dd>PostgreSQL, Supabase, Firebase, SQLite</dd></div>
+      <div><dt>IA</dt><dd>Claude API, Gemini, OpenAI API, DeepSeek, Function calling, YOLO</dd></div>
+      <div><dt>Infra</dt><dd>Docker, VPS, Cloudflare Tunnel, Vercel, Git</dd></div>
+      <div><dt>Embarcados</dt><dd>ESP32, Arduino, PlatformIO, MQTT, FFT, Controle PID</dd></div>
+      <div><dt>Arquitetura e testes</dt><dd>Hexagonal, MVVM, Jest, JUnit</dd></div>
+      <div><dt>Idiomas</dt><dd>Português nativo, Inglês intermediário</dd></div>
+    </dl>
+  </div>
+  <div class="usos" id="usos" aria-live="polite"></div>
+</section>
+
+<section id="gostos" class="gostos">
+  <h2>Fora do código</h2>
+  <p class="intro">Quatro coisas de que eu gosto, em versão jogável.</p>
+
+  <article class="chefe">
+    <div class="arena" id="arena">
+      <img id="chefe-foto" src="img/chefe.webp" width="720" height="900" loading="lazy" alt="Murilo encarando a câmera, muito sério">
+      <div class="alvo" aria-hidden="true"><i id="anel"></i><b id="perigo">危</b></div>
+      <div class="barra"><span id="chefe-nome">Murilo, o Sério</span><div class="postura" role="progressbar" aria-label="Postura do chefe" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="postura"><i></i></div></div>
+      <p class="fim" id="fim" aria-hidden="true"></p>
+    </div>
+    <div class="regras">
+      <h3>Hesitar é perder</h3>
+      <p>Sekiro é o meu souls-like preferido, então aqui também se vence na deflexão. Aperte o botão, ou toque na foto, quando o anel encostar no círculo. Seis acertos quebram a postura.</p>
+      <p>Se aparecer o 危 vermelho, não aperte nada.</p>
+      <p class="vidas" id="vidas" aria-label="3 vidas"><i></i><i></i><i></i></p>
+      <button class="botao" id="defletir" type="button">Começar a luta</button>
+      <p id="luta-msg" role="status"></p>
+    </div>
+  </article>
+
+  <article class="seda">
+    <div>
+      <h3>Fios de seda</h3>
+      <p>Escuto de tudo um pouco, e jogo muito Hollow Knight e Silksong. Toque num fio e depois deslize pelos outros.</p>
+      <div class="escalas" id="escalas" role="group" aria-label="Escala">
+        <button type="button" aria-pressed="true" data-notas="0,2,3,7,8,12,14,15">Caverna</button>
+        <button type="button" aria-pressed="false" data-notas="0,2,4,6,7,9,10,12">Baião</button>
+        <button type="button" aria-pressed="false" data-notas="0,3,5,6,7,10,12,15">Blues</button>
+      </div>
+    </div>
+    <div class="fios" id="fios"></div>
+  </article>
+
+  <div class="livros">
+    <article class="genio">
+      <h3>O gênio do crime</h3>
+      <p>No livro da turma do gordo, alguém está falsificando figurinhas. Uma destas seis é falsa. Qual?</p>
+      <div class="craques" id="craques"></div>
+      <p id="genio-msg" role="status">Olhe bem antes de acusar.</p>
+    </article>
+    <article class="algernon">
+      <h3>Flores para Algernon</h3>
+      <p>O Charlie do livro escreve relatórios de progresso. Este é o meu como programador. Arraste para avançar.</p>
+      <blockquote id="relatorio" aria-live="polite"></blockquote>
+      <input id="progresso" type="range" min="0" max="4" value="0" aria-label="Relatório de progresso">
+    </article>
+  </div>
+</section>
+</main>
+
+<footer id="contato" class="contato">
+  <h2>Tem um projeto ou uma vaga?</h2>
+  <a class="email" href="mailto:murillous01@gmail.com">murillous01@gmail.com</a>
+  <p class="links"><button type="button" id="copiar">Copiar e-mail</button><a href="https://linkedin.com/in/murilocastel">LinkedIn</a><a href="https://github.com/murillous">GitHub</a><a href="curriculo-murilo-castelhano.pdf">Currículo em PDF</a></p>
+</footer>
+
+<aside class="bandeja" id="bandeja" aria-label="Suas figurinhas" hidden>
+  <p id="contagem" role="status"></p>
+  <div class="monte" id="monte"></div>
+  <button type="button" id="colar-todas">Colar todas</button>
+  <button type="button" id="fechar">Fechar</button>
+</aside>
+</body>
+</html>
