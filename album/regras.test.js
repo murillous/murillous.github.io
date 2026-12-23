@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync, existsSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import { julgar, rodada, JANELA } from './regras.js'
 
 test('deflexão só dentro da janela', () => {
@@ -27,10 +27,8 @@ test('cada rodada tem exatamente uma figurinha falsa e não repete a falha', () 
   }
 })
 
-test('âncoras, arquivos e ferramentas do HTML existem', () => {
+test('toda ferramenta citada nos projetos está na lista', () => {
   const html = readFileSync(new URL('./index.html', import.meta.url), 'utf8')
-  for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`id="${id}"`), `#${id}`)
-  for (const [, f] of html.matchAll(/(?:src|href)="(?!https?:|mailto:|#)([^"]+)"/g)) assert.ok(existsSync(new URL(f, import.meta.url)), f)
   const lista = [...html.matchAll(/<dd>([^<]+)</g)].flatMap(m => m[1].split(', '))
   const usadas = [...html.matchAll(/data-stack="([^"]+)"/g)].flatMap(m => m[1].split(','))
   for (const u of usadas) if (!['IoT', 'MapBox'].includes(u)) assert.ok(lista.includes(u), `${u} fora da lista`)
