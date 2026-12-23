@@ -179,7 +179,7 @@ input[type=range] { width: 100%; height: 44px; accent-color: var(--cobalto); cur
 
 /* contato */
 .contato { background: var(--amarelo); padding: clamp(72px, 10vw, 140px) var(--margem); }
-.email { display: inline-block; margin: 30px 0 22px; font: 900 clamp(1.45rem, 5.6vw, 5rem)/1.1 Anybody, sans-serif; font-stretch: 78%; text-decoration-thickness: .07em; }
+.email { display: inline-block; margin: 30px 0 22px; font: 900 clamp(1rem, 4.3vw, 4.2rem)/1.1 Anybody, sans-serif; font-stretch: 78%; text-decoration-thickness: .07em; }
 .contato .links { font-size: 1.1rem; }
 body.com-bandeja .contato { padding-bottom: 220px; }
 

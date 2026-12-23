@@ -350,7 +350,7 @@ relatar()
 /* Contato */
 $('#copiar').addEventListener('click', async e => {
   try {
-    await navigator.clipboard.writeText('murillous01@gmail.com')
+    await navigator.clipboard.writeText('sergiomurilocastelhano@gmail.com')
     e.target.textContent = 'E-mail copiado'
   } catch {
     e.target.textContent = 'Não deu para copiar, selecione o e-mail acima'
