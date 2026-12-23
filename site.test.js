@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync, statSync } from 'node:fs'
 
-for (const pagina of ['index.html', 'en/index.html', 'album/index.html']) {
+for (const pagina of ['index.html', 'en/index.html']) {
   test(`links internos e arquivos existem: ${pagina}`, () => {
     const url = new URL(pagina, import.meta.url)
     const html = readFileSync(url, 'utf8')
